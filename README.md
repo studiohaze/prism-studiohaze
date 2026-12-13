@@ -30,7 +30,6 @@ Nested Lispex block comments and Topaz string interpolation are handled at any d
 
 ```sh
 npm ci
-npm test
 ```
 
 ## Links

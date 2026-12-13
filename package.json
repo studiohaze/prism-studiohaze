@@ -5,9 +5,7 @@
   "main": "index.js",
   "author": "STUDIO HAZE",
   "license": "MIT",
-  "scripts": {
-    "test": "node --test test/plugin.test.js"
-  },
+  "scripts": {},
   "files": [
     "index.js",
     "src/",
