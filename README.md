@@ -2,6 +2,8 @@
 
 Syntax highlighting for [Topaz](https://topaz.ooo/) and [Lispex](https://www.lispex.com/) in Prism 1.x, from STUDIO HAZE.
 
+The highlighting rules follow the Topaz 5.21 and Lispex 1.21 syntax lines. Syntax highlighting is not language validation or a claim of compatibility with Topaz 6.0 or Lispex 2.0.
+
 ## Install
 
 ```sh
@@ -34,9 +36,9 @@ npm ci
 
 ## Links
 
-- [Topaz documentation](https://topaz.ooo/en/docs)
+- [Topaz 5.21 documentation](https://topaz.ooo/v5.21/en/docs)
 - [Topaz source](https://github.com/studiohaze/topaz)
-- [Lispex documentation](https://www.lispex.com/en/docs)
+- [Lispex 1.21 documentation](https://www.lispex.com/v1.21/en/docs)
 
 ## License
 
